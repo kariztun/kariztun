@@ -17,6 +17,12 @@
   <img src="https://img.shields.io/badge/Open%20Source-FAFAFA?style=flat-square&color=18181b&labelColor=09090b" alt="Open Source" />
 </p>
 
+<p align="center">
+  <a href="https://t.me/kariztun">
+    <img src="https://img.shields.io/badge/Telegram-@kariztun-18181b?style=flat-square&labelColor=09090b&logo=telegram&logoColor=fafafa" alt="Telegram @kariztun" />
+  </a>
+</p>
+
 ---
 
 ### What I build
